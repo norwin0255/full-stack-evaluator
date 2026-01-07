@@ -1,0 +1,49 @@
+GET http://localhost:5215/tasks
+
+###
+POST http://localhost:5215/tasks
+Content-Type: application/json
+
+{
+    "title": "New Task",
+    "isDone": false,
+    "userId": "9"
+}
+
+###
+PUT http://localhost:5215/tasks/56
+Content-Type: application/json
+
+{
+    "title": "New Task",
+    "isDone": true,
+    "userId": "7"
+}
+
+###
+DELETE  http://localhost:5215/tasks/56
+
+
+
+###
+GET http://localhost:5215/users
+
+###
+POST http://localhost:5215/users
+Content-Type: application/json
+
+{
+  "email": "test@example.com",
+    "passwordHash": "SecurePassword123"
+}
+
+###
+PUT http://localhost:5215/users/7
+Content-Type: application/json
+
+{
+  "email": "tes123t@example.com",
+    "passwordHash": "NewSecurePassword456"
+}
+###
+DELETE http://localhost:5215/users/8

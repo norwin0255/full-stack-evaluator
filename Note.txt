@@ -1,0 +1,32 @@
+Backend
+    - Database
+        > Name: FULL_STACK_EVALUATOR.
+
+    - Connection string: "DefaultConnection": "host=localhost;port=5432;database=FULL_STACK_EVALUATOR;username=postgres;password=admin"
+
+    - TaskController
+        > Update GET to include User info (for displaying email on frontend).
+
+    - DTOs
+        > Create DTOs for User and Task.
+        > Purpose: show only necessary data for viewing, inserting, and updating.
+
+    - Create RESTful API for testing.
+
+    - Add CORS to backend.
+
+Frontend
+    - Install Tailwind CSS.
+
+    - Axios.js > update baseURL to backend link.
+
+    - Add BrowserRouter for navigation.
+
+    Modules:
+    - Task Management: add, view, update, monitor tasks.
+    - User Management: add, view, update, monitor users.
+
+    How to Use the System
+    - Home: view all tasks.
+    - Task Management: add/update/delete tasks, view list.
+    - User Management: add/update/delete users, view list.
